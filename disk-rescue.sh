@@ -331,7 +331,7 @@ case ${1:-} in
   check) shift; cmd_check "$@" ;;
   image) shift; cmd_image "$@" ;;
   run) shift; cmd_run "$@" ;;
-  status) shift; cmd_status ;;
+  status) shift; cmd_status $1 ;;
   mount) shift; cmd_mount "$@" ;;
   umount) shift; cmd_umount "$@" ;;
   *) usage ;;
